@@ -1,2 +1,2 @@
 # sl23.dpdns.org
-A paid shortlink website
+我的商务站
